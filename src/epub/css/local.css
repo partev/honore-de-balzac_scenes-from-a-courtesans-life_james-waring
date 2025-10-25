@@ -189,10 +189,6 @@ figure.full-page{
 /* end of images */
 
 /* letters */
-[epub|type~="z3998:letter"] header{
-	text-align: right;
-}
-
 footer{
 	margin-top: 1em;
 	text-align: right;
@@ -204,7 +200,6 @@ footer{
 }
 
 [epub|type~="z3998:sender"],
-[epub|type~="z3998:recipient"],
 [epub|type~="z3998:salutation"],
 [epub|type~="z3998:signature"]{
 	font-variant: small-caps;
@@ -253,3 +248,34 @@ span.elision{
 	margin-left: 3em;
 }
 /* end of poem/verse/song */
+
+/* custom */
+[epub|type~="z3998:letter"] header{
+	margin-bottom: 1em;
+	text-align: center;
+}
+
+[epub|type~="z3998:recipient"],
+#part-3 blockquote:nth-of-type(7) header p:first-of-type{
+	font-style: italic;
+}
+
+#part-1 blockquote:nth-of-type(3){
+	font-style: italic;
+	text-align: center;
+}
+
+#part-2 ul{
+	list-style-type: none;
+}
+
+#part-3 blockquote:first-of-type header,
+#part-3 blockquote:nth-of-type(4) header{
+	font-style: italic;
+	margin-bottom: 1em;
+}
+
+#part-3 blockquote:nth-of-type(7) [epub|type~="se:letter.dateline"]{
+	text-align: right;
+}
+/* end of custom */
