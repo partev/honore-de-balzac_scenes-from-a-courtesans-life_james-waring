@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <se-lint-ignore>
 	<file path="part-4.xhtml">
-		<ignore>
-			<code>t-003</code>
+		<ignore code="t-003">
+			<line>1013</line>
 			<reason>The dialog is continued in the next paragraph.</reason>
 		</ignore>
 	</file>
