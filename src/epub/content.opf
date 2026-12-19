@@ -55,10 +55,12 @@
 		<link href="https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79071094.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
 		<dc:contributor id="translator">James Waring</dc:contributor>
 		<meta property="file-as" refines="#translator">Waring, James</meta>
 		<link href="https://en.wikipedia.org/wiki/Ellen_Marriage" refines="#translator" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/no2011175118.html" refines="#translator" rel="schema:sameAs"/>
+		<meta property="role" refines="#translator" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
 		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
 		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
@@ -79,6 +81,7 @@
 		<dc:contributor id="transcriber-4">David Widger</dc:contributor>
 		<meta property="file-as" refines="#transcriber-4">Widger, David</meta>
 		<link href="https://id.loc.gov/authorities/names/no2011017869.html" refines="#transcriber-4" rel="schema:sameAs"/>
+		<meta property="role" refines="#transcriber-4" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Vince Rice</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Rice, Vince</meta>
 		<link href="https://www.brokenandsaved.com/" refines="#producer-1" rel="schema:url"/>
