@@ -1,0 +1,1 @@
+Most of the instances of asides in Part IV were not moved to endnotes because unlike the others, they are not translation asides but authorial, i.e. are present in the original French.
