@@ -37,6 +37,11 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">The Human Comedy</meta>
+		<meta property="collection-type" refines="#collection-1">series</meta>
+		<meta id="collection-2" property="belongs-to-collection">The Human Comedy: Scenes from Parisian Life</meta>
+		<meta property="collection-type" refines="#collection-2">series</meta>
+		<meta property="schema:additionalType">http://schema.org/Collection</meta>
 		<meta property="schema:abstract">A poor poet and a courtesan become involved in a tragic love affair in Paris.</meta>
 		<dc:description>
 			&lt;p&gt;Lucien de Rubempré has made a deal with the devil in the form of the Machiavellian Abbé Carlos Herrera, who may or may not be an actual abbé. Herrera offers Lucien fame and fortune if he will be blindly obedient to Hererra’s every instruction. As Lucien is deeply in debt at the time, he readily agrees.&lt;/p&gt;
